@@ -7,6 +7,8 @@ from urllib.parse import urljoin
 URLS = {
     "教务处-教学通知": "https://jwc.gzhu.edu.cn/jxtz.htm",
     "学校-通知公告": "https://www.gzhu.edu.cn/z__l/tzgg.htm",
+    "机电学院-通知公告": "https://jdxy.gzhu.edu.cn/tzgg.htm",   # 待核对：若抓取不到，替换为机电学院通知栏实际网址
+    "创业学院-通知公告": "https://cxcy.gzhu.edu.cn/tzgg.htm",  # 待核对：若抓取不到，替换为创业学院通知栏实际网址
 }
 
 BARK_URL = os.getenv("BARK_URL", "")
